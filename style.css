@@ -25,13 +25,13 @@
 }
 
 /* Trigger image styling */
-.trigger-img {
+.slideshowtrigger {
   width: 250px;
   cursor: pointer;
   border-radius: 6px;
   transition: opacity 0.2s;
 }
-.trigger-img:hover {
+.slideshowtrigger:hover {
   opacity: 0.85;
 }
 
