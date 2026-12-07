@@ -64,22 +64,24 @@ body {
 
 <br>
 
-<div id="slideshowModal" class="modal">
-  <span class="close-btn" onclick="closeSlideshow()">&times;</span>
-  
-  <div class="image-container">
-    <button class="prev-btn" onclick="changeSlide(-1)">&#10094;</button>
-    <img id="slideImage" src="" alt="Slideshow">
-    <button class="next-btn" onclick="changeSlide(1)">&#10095;</button>
-  </div>
-</div>
 Late summer 2026.<br />
 Campground Host in Bryce Canyon NP.<br />
-<img src="photos/small_bryce/Bryce-Selected - 1.jpeg" style="max-width: 100%; alt="Open Slideshow by clicking this image." class="slideshowtrigger" onclick="openSlideshow(0)">
+<!-- 1. The Trigger Image (Click this to start) -->
+<img src="photos/small_bryce/Bryce-Selected - 1.jpeg" alt="Open Slideshow by clicking this image." class="class="slideshowtrigger" onclick="openSlideshow(0)">
 
+<!-- 2. The Fullscreen Slideshow Modal -->	
+<div id="slideshowModal" class="modal">
+  	<span class="close-btn" onclick="closeSlideshow()">&times;</span>
 
+	<img src="photos/small_bryce/Bryce-Selected - 1.jpeg" style="max-width: 100%; alt="Open Slideshow by clicking this image." class="slideshowtrigger" onclick="openSlideshow(0)">  
+  	<div class="image-container">
+    	<img id="slideImage" >
+  	</div>
+</div>
 
-
+<!-- 2. The Fullscreen Slideshow Modal -->
+<div id="slideshowModal" class="modal">
+  <span class="close-btn" onclick="closeSlideshow()">&times;</span>
   <!-- Slideshow container -->
   <div class="slideshow-container">
   	<!-- Next and previous buttons -->
@@ -87,6 +89,7 @@ Campground Host in Bryce Canyon NP.<br />
 	<button class="next" onclick="plusSlides(1)">&#10095;</button>
 	  
 	  <!-- Full-width images with number and caption text -->
+	  <img id="slideImage" src="" alt="Slideshow">
 	  <div class="mySlides fade">
 	    <div class="numbertext">1 / 3</div>
 	    <img src="photos/small_bryce/Bryce-Selected - 1.jpeg" class="Bryce_img" alt="Looking over the edge into Bryce Canyon NP.">
