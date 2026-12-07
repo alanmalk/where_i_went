@@ -63,17 +63,21 @@ body {
 
 
 <br>
-<table style="width:700px;">
-	<tr>
-		<td width="550" bordercolor="#CCFFFF">
-			Late summer 2026.<br />
-			Campground Host in Bryce Canyon NP.<br />
-		</td>
-		<td align="left" style="height:170px">
-			<img src="photos/small_bryce/Bryce-Selected - 1.jpeg" alt="Company Logo" style="max-width: 100%; height: auto;">
-		</td>
-	</tr>
-</table>
+
+<div id="slideshowModal" class="modal">
+  <span class="close-btn" onclick="closeSlideshow()">&times;</span>
+  
+  <div class="image-container">
+    <button class="prev-btn" onclick="changeSlide(-1)">&#10094;</button>
+    <img id="slideImage" src="" alt="Slideshow">
+    <button class="next-btn" onclick="changeSlide(1)">&#10095;</button>
+  </div>
+</div>
+Late summer 2026.<br />
+Campground Host in Bryce Canyon NP.<br />
+<img src="photos/small_bryce/Bryce-Selected - 1.jpeg" style="max-width: 100%; alt="Open Slideshow by clicking this image." class="slideshowtrigger" onclick="openSlideshow(0)">
+
+
 
 
   <!-- Slideshow container -->
