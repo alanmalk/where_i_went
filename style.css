@@ -10,6 +10,15 @@
   box-sizing: border-box; /* Ensures padding and borders don't push it over 100% */
 }
 
+.slideshow-container img {
+  max-height: 100vh;
+  max-height: 100dvh;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain; /* Keeps the full image visible without stretching/cropping */
+}
+
 
 /* Hide the images by default */
 .mySlides {
