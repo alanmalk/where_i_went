@@ -24,6 +24,28 @@
   display: none;
 }
 
+/* Trigger image styling */
+.trigger-img {
+  width: 250px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: opacity 0.2s;
+}
+.trigger-img:hover {
+  opacity: 0.85;
+}
+
+/* Fullscreen dark overlay (hidden by default) */
+.modal {
+  display: none; 
+  position: fixed;
+  inset: 0; /* Covers the entire screen */
+  background-color: rgba(0, 0, 0, 0.9);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
 /* Next button */
 .next {
   cursor: pointer;
