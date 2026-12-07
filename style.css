@@ -8,7 +8,7 @@
   margin: 0 auto;
   overflow-y: auto; /* Adds a vertical scrollbar only if content overflows */
   box-sizing: border-box; /* Ensures padding and borders don't push it over 100% */
-  display: inline-block; /* Shrinks the container to fit the image size */
+ <!--  display: inline-block; /* Shrinks the container to fit the image size */ -->
 }
 
 .slideshow-container img {
@@ -32,6 +32,8 @@
   margin-top: -22px;
   padding: 16px;
   color: red;
+  right: 0;
+  border-radius: 3px 0 0 3px;
   font-weight: bold;
   font-size: 18px;
   transition: 0.6s ease;
@@ -51,11 +53,6 @@
   transition: 0.6s ease;
   border-radius: 0 3px 3px 0;
   user-select: none;
-}
-/* Position the "next button" to the right */
-.next {
-  right: 0;
-  border-radius: 3px 0 0 3px;
 }
 
 /* On hover, add a black background color with a little bit see-through */
