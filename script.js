@@ -1,8 +1,8 @@
 // List your slideshow images here
 const images = [
-  "image1.jpg",
-  "image2.jpg",
-  "image3.jpg"
+  "photos/small_bryce/Bryce-Selected - 1.jpeg",
+  "photos/small_bryce/Bryce-Selected - 2.jpeg",
+  "photos/small_bryce/Bryce-Selected - 3.jpeg"
 ];
 
 let currentIndex = 0;
