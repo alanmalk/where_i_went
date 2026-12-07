@@ -2,8 +2,6 @@
 
 /* Slideshow container */
 .slideshow-container {
-  max-height: calc(100vh - 80px); /* Example: 80px header/margin space *//
-  max-height: 100dvh; /* Dynamic viewport height: accounts for mobile browser address bars */
   position: absolute;
   margin: 0 auto;
   overflow-y: auto; /* Adds a vertical scrollbar only if content overflows */
@@ -12,8 +10,11 @@
 }
 
 .slideshow-container img {
+  max-height: calc(100vh - 80px); /* Example: 80px header/margin space *//
+  max-height: 100dvh; /* Dynamic viewport height: accounts for mobile browser address bars */
   display: block; /* Removes the tiny bottom whitespace gap under images */
   width: auto;
+  height: auto;
   object-fit: contain; /* Keeps the full image visible without stretching/cropping */
 }
 
