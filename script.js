@@ -1,3 +1,31 @@
+// List your slideshow images here
+const images = [
+  "image1.jpg",
+  "image2.jpg",
+  "image3.jpg"
+];
+
+let currentIndex = 0;
+const modal = document.getElementById("slideshowModal");
+const slideImage = document.getElementById("slideImage");
+
+function openSlideshow(index) {
+  currentIndex = index;
+  slideImage.src = images[currentIndex];
+  modal.style.display = "flex"; // Shows the modal and centers the image
+}
+
+function closeSlideshow() {
+  modal.style.display = "none";
+}
+
+function changeSlide(step) {
+  currentIndex = (currentIndex + step + images.length) % images.length; // Loops cleanly
+  slideImage.src = images[currentIndex];
+}
+
+///////////////////////////////////////
+
 let slideIndex = 1;
 showSlides(slideIndex);
 
