@@ -1,15 +1,10 @@
-let currentIndex = 0;
-const modal = document.getElementById("slideshowModal");
-const slideImage = document.getElementById("slideImage");
 
-function openSlideshow(index) {
-  currentIndex = index;
-  slideImage.src = images[currentIndex];
-  modal.style.display = "flex"; // Shows the modal and centers the image
+function openSlideshow() {
+  mySlides.style.display = "flex";
 }
 
 function closeSlideshow() {
-  modal.style.display = "none";
+  mySlides.style.display = "none";
 }
 
 
