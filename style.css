@@ -8,7 +8,7 @@
 /* Slideshow container */
 .slideshow-container {
   display: var(--slideshow-visibility);
-  position: absolute;
+  position: relative;
   margin: 0 auto;
   overflow-y: auto; /* Adds a vertical scrollbar only if content overflows */
   box-sizing: border-box; /* Ensures padding and borders don't push it over 100% */
@@ -30,7 +30,7 @@
 
 /* Trigger image styling */
 .slideshowtrigger {
-  max-width: 25%;
+  max-width: 15%;
   height: auto;
   cursor: pointer;
   border-radius: 6px;
@@ -42,7 +42,7 @@
 }
 
 
-.next { /* Next button */
+.next { /* Next (right) button */
   cursor: pointer;
   position: absolute;
   top: 50%;
@@ -58,10 +58,11 @@
   user-select: none;
 }
 
-.prev { /* Previous button */
+.prev { /* Previous (left) button */
   cursor: pointer;
   position: absolute;
   top: 50%;
+  left: 10px;
   width: auto;
   margin-top: -22px;
   padding: 16px;
