@@ -36,10 +36,12 @@
 
 /* Trigger image styling */
 .slideshowtrigger {
-  width: 250px;
+  max-width: 25%;
+  height: auto;
   cursor: pointer;
   border-radius: 6px;
   transition: opacity 0.2s;
+  /* display: block;       Removes the tiny blank gap under images */
 }
 .slideshowtrigger:hover {
   opacity: 0.85;
