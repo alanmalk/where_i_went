@@ -17,7 +17,7 @@
 .slideshow-container img {
   max-height: calc(100vh - 80px); /* Example: 80px header/margin space */
   max-height: 100dvh; /* Dynamic viewport height: accounts for mobile browser address bars */
-  display: block; /* Removes the tiny bottom whitespace gap under images */
+  /* display: block;  Removes the tiny bottom whitespace gap under images */ 
   width: auto;
   height: auto;
   object-fit: contain; /* Keeps the full image visible without stretching/cropping */
