@@ -2,7 +2,7 @@ const button = document.getElementById('changeColor');
 const root = document.documentElement; // Targets :root
 
 button.addEventListener('click', () => {
-  root.style.setProperty('--primary-color', '#ff4500');
+  root.style.setProperty('--slideshow-visibility', "flex");
 });
 
 function openSlideshow() {
