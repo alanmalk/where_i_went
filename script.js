@@ -1,3 +1,10 @@
+const button = document.getElementById('changeColor');
+const root = document.documentElement; // Targets :root
+
+button.addEventListener('click', () => {
+  root.style.setProperty('--primary-color', '#ff4500');
+});
+
 function openSlideshow() {
   mySlides.style.display = "flex";
 }
