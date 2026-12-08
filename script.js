@@ -1,7 +1,7 @@
-const button = document.getElementById('changeColor');
+const theSlideShow = document.getElementById('slideshowVisible');
 const root = document.documentElement; // Targets :root
 
-button.addEventListener('click', () => {
+theSlideShow.addEventListener('click', () => {
   root.style.setProperty('--slideshow-visibility', "flex");
 });
 
