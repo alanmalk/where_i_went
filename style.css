@@ -24,6 +24,9 @@
   object-fit: contain; /* Keeps the full image visible without stretching/cropping */
 }
 
+.hideTheShow { /* Will toggle this by clicking on the first photograph */
+  display: "none";
+}
 
 /* Hide the images by default */
 .mySlides {
