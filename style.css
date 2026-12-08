@@ -1,7 +1,7 @@
 * {box-sizing:border-box}
 
 :root {
-  --slideshow-visibility: none;
+  --slideshow-visibility: "none";
 }
 
 /* Slideshow container */
