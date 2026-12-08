@@ -7,16 +7,14 @@
 
 /* Slideshow container */
 .slideshow-container {
-  display: var(--slideshow-visibility);
+  display: var(--slideshow-visibility, none);
   position: absolute;
   margin: 0 auto;
   overflow-y: auto; /* Adds a vertical scrollbar only if content overflows */
   box-sizing: border-box; /* Ensures padding and borders don't push it over 100% */
-  display: inline-block; /* Shrinks the container to fit the image size */
 }
 
 .slideshow-container img {
-  display: var(--slideshow-visibility);
   max-height: calc(100vh - 80px); /* Example: 80px header/margin space */
   max-height: 100dvh; /* Dynamic viewport height: accounts for mobile browser address bars */
   display: block; /* Removes the tiny bottom whitespace gap under images */
