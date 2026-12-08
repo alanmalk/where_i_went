@@ -5,13 +5,6 @@ theSlideShow.addEventListener('click', () => {
   root.style.display.setProperty('--slideshow-visibility', "flex");
 });
 
-function openSlideshow() {
-  mySlides.style.display = "flex";
-}
-
-function closeSlideshow() {
-  mySlides.style.display = "none";
-}
 ///////////////////////////////////////
 
 let slideIndex = 1;
