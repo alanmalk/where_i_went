@@ -7,7 +7,7 @@
 
 /* Slideshow container */
 .slideshow-container {
-  display: var(--slideshow-visibility, none);
+  display: var(--slideshow-visibility);
   position: absolute;
   margin: 0 auto;
   overflow-y: auto; /* Adds a vertical scrollbar only if content overflows */
