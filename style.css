@@ -5,7 +5,7 @@
   --slideshow-visibility: none;
 }
 
-opening-img {
+.opening-img { /* Beginner warning - start class with a dot */
   display: block;
   margin-left: auto;
   margin-right: auto;
