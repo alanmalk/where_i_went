@@ -1,4 +1,3 @@
-
 function openSlideshow() {
   mySlides.style.display = "flex";
 }
@@ -6,8 +5,6 @@ function openSlideshow() {
 function closeSlideshow() {
   mySlides.style.display = "none";
 }
-
-
 ///////////////////////////////////////
 
 let slideIndex = 1;
