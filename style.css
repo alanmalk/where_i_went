@@ -5,6 +5,15 @@
   --slideshow-visibility: none;
 }
 
+opening-img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100px;
+  max-width: 20%;
+  height: auto:
+}
+
 /* Slideshow container */
 .slideshow-container {
   display: var(--slideshow-visibility);
