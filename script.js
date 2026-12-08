@@ -1,4 +1,4 @@
-const theSlideShow = document.getElementById('slideshowVisible');
+const theSlideShow = document.getElementById('open_the_slideshow'); // Attach to the first photo.
 const root = document.documentElement; // Targets :root
 
 theSlideShow.addEventListener('click', () => {
