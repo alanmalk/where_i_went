@@ -1,7 +1,8 @@
+/* Beginner error ==> No quotes around attribute values */
 * {box-sizing:border-box}
 
 :root {
-  --slideshow-visibility: "none";
+  --slideshow-visibility: none;
 }
 
 /* Slideshow container */
@@ -25,7 +26,7 @@
 }
 
 .hideTheShow { /* Will toggle this by clicking on the first photograph */
-  display: "none";
+  display: none;
 }
 
 /* Hide the images by default */
