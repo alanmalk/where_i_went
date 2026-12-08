@@ -2,7 +2,7 @@ const theSlideShow = document.getElementById('slideshowVisible');
 const root = document.documentElement; // Targets :root
 
 theSlideShow.addEventListener('click', () => {
-  root.style.setProperty('--slideshow-visibility', "flex");
+  root.style.display.setProperty('--slideshow-visibility', "flex");
 });
 
 function openSlideshow() {
