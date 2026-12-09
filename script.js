@@ -5,11 +5,6 @@ theSlideShow.addEventListener('click', () => {
   root.style.setProperty('--slideshow-visibility', "flex"); 
 });
 
-///////////////////////////////////////
-
-let slideIndex = 1;
-showSlides(slideIndex);
-
 // Next/previous controls
 function plusSlides(n) {
   showSlides(slideIndex += n);
@@ -33,3 +28,6 @@ window.addEventListener('load', () => {
     console.log('SlideIndex is now:', slideIndex);
   } 
 });
+
+let slideIndex = 1;
+showSlides(slideIndex);
