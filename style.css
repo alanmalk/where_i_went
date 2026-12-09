@@ -117,6 +117,10 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   font-size: 24px;
   padding: 8px 12px;
   transition: color 0.3s ease; /* Smooth color fade */
+  /* let the text formatting propegate into the button */
+  background: none; 
+  border: none; 
+  font-family: inherit;
 }
 
 .endSlideshowControl:hover {
