@@ -31,6 +31,7 @@ function showSlides(n) {
 } 
 
 function closeBryceSlideshow() {
-  var slideIndex = 1;  // Back to the beginning, if we start over
+  slideIndex = 1;          // Back to the beginning, if we start over
+  console.log('After closing the slide show, SlideIndex is now:', slideIndex);
   root.style.setProperty('--slideshow-visibility', 'none');
 }
