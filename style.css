@@ -110,14 +110,13 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
 
 .endSlideshowControl {
   display: var(--slideshow-visibility);
-  position: absolute;
-  top: 20px;
-  right: 30px;
+  justify-content: center;              /* Centers the text horizontally when display is 'flex' */
+  margin: 10px auto 0 auto;             /* Adds Npx of breathing room below the slideshow */
+  width: fit-content;                   /* Keeps the clickable area tight 
   color: blue;
   font-size: 24px;
   padding: 8px 12px;
   transition: color 0.3s ease; /* Smooth color fade */
-  text-align: center;
 }
 
 .endSlideshowControl:hover {
