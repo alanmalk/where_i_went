@@ -107,25 +107,30 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   background-color: rgba(0,0,0,0.8);
 }
 
-
+/* 1. Positions and centers the wrapper div below the slideshow */
 .endSlideshowControl {
-  display: var(--slideshow-visibility);
-  justify-content: center;              /* Centers the text horizontally when display is 'flex' */
-  margin: 10px auto 0;                  /* Adds Npx of breathing room below the slideshow */
+  display: var(--slideshow-visibility); /* Toggles between 'none' and 'flex' */
+  justify-content: center;              /* Centers the button horizontally */
+  margin: 15px auto 0;                  /* Adds 15px spacing below the slideshow */
   width: fit-content;                   /* Keeps the clickable area tight */
+}
+
+/* 2. Styles the actual <button> text and removes default browser button box */
+.endSlideshowControl button {
   color: blue;
   font-size: 24px;
   padding: 8px 12px;
-  transition: color 0.3s ease; /* Smooth color fade */
-  /* let the text formatting propegate into the button */
-  background: none; 
-  border: none; 
+  transition: color 0.3s ease;
+  /* let the text formatting propegate into the button - otherwise default text is used. */
+  background: none;
+  border: none;
   font-family: inherit;
 }
 
-.endSlideshowControl:hover {
-  color: red;      /* Hover text color */
-  cursor: pointer; /* Changes arrow to a clickable hand icon */
+/* 3. Hover effect on the button */
+.endSlideshowControl button:hover {
+  color: red;
+  cursor: pointer;
 }
 
 
