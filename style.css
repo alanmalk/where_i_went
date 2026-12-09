@@ -107,7 +107,7 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
 }
 
 .endSlideshowControl span {
-  color: red;
+  color: blue;
   font-size: 24px;
   padding: 8px 12px;
   text-align: center;
