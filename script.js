@@ -31,7 +31,7 @@ function showSlides(n) {
 } 
 
 function closeBryceSlideshow() {
-  slideIndex = 1;          // Back to the beginning, if we start over
-  console.log('After closing the slide show, SlideIndex is now:', slideIndex);
+  currentSlide(1); // Resets slideIndex to 1 AND updates the visible slide to photo 1
   root.style.setProperty('--slideshow-visibility', 'none');
+  console.log('After closing the slide show, SlideIndex is now:', slideIndex);
 }
