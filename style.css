@@ -17,20 +17,18 @@
 /* Slideshow container */
 .slideshow-container {
   display: var(--slideshow-visibility);
-
   align-items: center; /* Vertically centers them with each other */
   gap: 0px;           /* Adds space between them (set to 0 for no gap) */
-
-  
   position: relative;
+  max-height: 80vh;
   margin: 0 auto;
   overflow-y: auto; /* Adds a vertical scrollbar only if content overflows */
   box-sizing: border-box; /* Ensures padding and borders don't push it over 100% */
 }
 
 .slideshow-container img {
-  max-height: calc(100vh - 80px); /* Example: 80px header/margin space */
-  max-height: calc(100dvh - 40px); /* Dynamic viewport height: accounts for mobile browser address bars */
+  max-height: calc(80vh - 80px); /* Example: 80px header/margin space */
+  max-height: calc(80dvh - 40px); /* Dynamic viewport height: accounts for mobile browser address bars */
   /* display: block;  Removes the tiny bottom whitespace gap under images */ 
   width: auto;
   height: auto;
