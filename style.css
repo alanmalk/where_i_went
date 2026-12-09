@@ -102,6 +102,23 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   user-select: none;
 }
 
+.endSlideshowControl {
+  display: var(--slideshow-visibility);
+}
+
+.endSlideshowControl span {
+  color: red;
+  font-size: 24px;
+  padding: 8px 12px;
+  text-align: center;
+  transition: color 0.3s ease; /* Smooth color fade */
+}
+
+.endSlideshowControl span:hover {
+  color: red;      /* Hover text color */
+  cursor: pointer; /* Changes arrow to a clickable hand icon */
+}
+
 .close-btn { /* Close 'X' Button */
   cursor: pointer;
   position: absolute;
