@@ -5,6 +5,13 @@
   --slideshow-visibility: none;
 }
 
+body { /* Making adjustments for eventual slide show by shrinking the image later.*/
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box; /* Includes the 20px padding inside the 100vh limit */
+  min-height: 100vh;
+}
+
 .opening-img { /* Beginner warning - start class with a dot */
   display: block;
   margin-left: auto;
@@ -20,7 +27,8 @@
   align-items: center; /* Vertically centers them with each other */
   gap: 0px;           /* Adds space between them (set to 0 for no gap) */
   position: relative;
-  max-height: 80vh;
+  max-height: 00vh;
+  max-width: 90vw;
   margin: 0 auto;
   /* overflow-y: auto; /* Adds a vertical scrollbar only if content overflows */
   overflow: hidden; /* Hides any scrollbars if content slightly overflows */
@@ -30,6 +38,7 @@
 .slideshow-container img {
   max-height: calc(80vh - 80px); /* Example: 80px header/margin space */
   max-height: calc(80dvh - 40px); /* Dynamic viewport height: accounts for mobile browser address bars */
+  max-width: 100%;
   display: block;  /* Removes the tiny bottom whitespace gap under images */ 
   width: auto;
   height: auto;
