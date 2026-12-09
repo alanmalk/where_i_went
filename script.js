@@ -4,13 +4,11 @@ const root = document.documentElement; // Targets :root
 
 theSlideShow.addEventListener('click', () => {
   root.style.setProperty('--slideshow-visibility', "flex"); 
-  
   theslideshowContainer.scrollIntoView({
   behavior: 'smooth',
   block: 'center',
   inline: 'center'
   });
-  
 });
 
 let slideIndex = 1;
