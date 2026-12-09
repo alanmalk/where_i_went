@@ -49,11 +49,7 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   color: blue;
   font-size: 24px;
   padding: 8px 12px;
-  position: absolute;
-  top: 100%;
-  width: 100%;
-  left: 20%;
-  text-align: left;
+  text-align: center;
 }
 
 /* Hide the images by default */
