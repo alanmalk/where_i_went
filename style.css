@@ -8,7 +8,6 @@
 body { /* Making adjustments for eventual slide show by shrinking the image later.*/
   margin: 0;
   padding: 20px;
-  box-sizing: border-box; /* Includes the 20px padding inside the 100vh limit */
   min-height: 100vh;
 }
 
