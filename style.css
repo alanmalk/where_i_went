@@ -111,7 +111,7 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
 .endSlideshowControl {
   display: var(--slideshow-visibility);
   justify-content: center;              /* Centers the text horizontally when display is 'flex' */
-  margin: 10px auto 0 auto 0;           /* Adds Npx of breathing room below the slideshow */
+  margin: 10px auto 0;                  /* Adds Npx of breathing room below the slideshow */
   width: fit-content;                   /* Keeps the clickable area tight */
   color: blue;
   font-size: 24px;
