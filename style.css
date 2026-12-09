@@ -30,11 +30,22 @@
 
 .slideshow-container img {
   max-height: calc(100vh - 80px); /* Example: 80px header/margin space */
-  max-height: 100dvh; /* Dynamic viewport height: accounts for mobile browser address bars */
+  max-height: calc(100dvh - 40px); /* Dynamic viewport height: accounts for mobile browser address bars */
   /* display: block;  Removes the tiny bottom whitespace gap under images */ 
   width: auto;
   height: auto;
   object-fit: contain; /* Keeps the full image visible without stretching/cropping */
+}
+
+.slideshow-container span {
+  color: blue;
+  font-size: 24px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 100%;
+  width: 100%;
+  left: 20%;
+  text-align: left;
 }
 
 /* Hide the images by default */
