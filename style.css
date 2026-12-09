@@ -26,7 +26,7 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   align-items: center; /* Vertically centers them with each other */
   gap: 0px;           /* Adds space between them (set to 0 for no gap) */
   position: relative;
-  max-height: 00vh;
+  max-height: 90vh;
   max-width: 90vw;
   margin: 0 auto;
   /* overflow-y: auto; /* Adds a vertical scrollbar only if content overflows */
