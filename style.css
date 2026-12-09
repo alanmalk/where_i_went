@@ -120,7 +120,7 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   text-align: center;
 }
 
-.endSlideshowControl span:hover {
+.endSlideshowControl:hover {
   color: red;      /* Hover text color */
   cursor: pointer; /* Changes arrow to a clickable hand icon */
 }
