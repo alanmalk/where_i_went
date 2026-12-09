@@ -111,15 +111,16 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
 .endSlideshowControl {
   display: var(--slideshow-visibility);
   position: absolute;
-}
-
-.endSlideshowControl span {
-  color: blue;
-  font-size: 24px;
-  padding: 8px 12px;
   top: 20px;
   right: 30px;
   text-align: center;
+}
+
+.endSlideshowControl span {
+  display: inline-block;
+  color: blue;
+  font-size: 24px;
+  padding: 8px 12px;
   transition: color 0.3s ease; /* Smooth color fade */
 }
 
