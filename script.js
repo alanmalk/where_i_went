@@ -29,3 +29,7 @@ function showSlides(n) {
   slides[slideIndex-1].style.display = "block";
   console.log('SlideIndex is now:', slideIndex);
 } 
+
+function closeBryceSlideshow() {
+  root.style.setProperty('--slideshow-visibility', 'none');
+}
