@@ -103,11 +103,11 @@
 
 /* Caption text */
 .text {
-  color: #f2f2f2;
+  color: blue;
   font-size: 18px;
   padding: 8px 12px;
   position: absolute;
-  bottom: -8px;
+  bottom: -24px;
   width: 100%;
   left: 20%;
   text-align: left;
