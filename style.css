@@ -102,36 +102,32 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   user-select: none;
 }
 
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+
 .endSlideshowControl {
   display: var(--slideshow-visibility);
+  position: absolute;
 }
 
 .endSlideshowControl span {
   color: blue;
   font-size: 24px;
   padding: 8px 12px;
+  top: 20px;
+  right: 30px;
   text-align: center;
   transition: color 0.3s ease; /* Smooth color fade */
 }
 
-.endSlideshowControl span:hover {
+.close-btn button:hover { /* Close slide show button */
   color: red;      /* Hover text color */
   cursor: pointer; /* Changes arrow to a clickable hand icon */
 }
 
-.close-btn { /* Close 'X' Button */
-  cursor: pointer;
-  position: absolute;
-  top: 20px;
-  right: 30px;
-  color: blue;
-  font-size: 18px;
-}
-
-/* On hover, add a black background color with a little bit see-through */
-.prev:hover, .next:hover {
-  background-color: rgba(0,0,0,0.8);
-}
 
 /* Caption text */
 .text {
