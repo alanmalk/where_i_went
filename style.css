@@ -12,13 +12,13 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   min-height: 100vh;
 }
 
-.opening-img { /* Beginner warning - start class with a dot */
+.opening-img { /* Beginner warning - start class with a dot for use with 'class' */
   display: block;
   margin-left: auto;
   margin-right: auto;
   width: 100px;
   max-width: 20%;
-  height: auto:
+  height: auto;
 }
 
 /* Slideshow container */
