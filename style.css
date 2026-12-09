@@ -55,7 +55,6 @@
   opacity: 0.85;
 }
 
-
 .next { /* Next (right) button */
   cursor: pointer;
   position: relative;
@@ -74,7 +73,7 @@
 
 .prev { /* Previous (left) button */
   cursor: pointer;
-  position: absolute;
+  position: relative;
   top: 50%;
   left: 10px;
   width: auto;
