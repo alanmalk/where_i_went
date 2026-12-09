@@ -9,6 +9,7 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   margin: 0;
   padding: 20px;
   min-height: 100vh;
+  
 }
 
 .opening-img { /* Beginner warning - start class with a dot for use with 'class' */
