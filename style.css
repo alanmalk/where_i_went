@@ -1,4 +1,4 @@
-/* Beginner error ==> No quotes around attribute values */
+/* Beginner error ==> NO quotes around attribute values */
 * {box-sizing:border-box}
 
 :root {
@@ -17,6 +17,11 @@
 /* Slideshow container */
 .slideshow-container {
   display: var(--slideshow-visibility);
+
+  align-items: center; /* Vertically centers them with each other */
+  gap: 0px;           /* Adds space between them (set to 0 for no gap) */
+
+  
   position: relative;
   margin: 0 auto;
   overflow-y: auto; /* Adds a vertical scrollbar only if content overflows */
