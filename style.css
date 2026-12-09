@@ -64,7 +64,6 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   cursor: pointer;
   border-radius: 6px;
   transition: opacity 0.2s;
-  /* display: block;       Removes the tiny blank gap under images */
 }
 .slideshowtrigger:hover {
   opacity: 0.85;
@@ -111,7 +110,7 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
 .endSlideshowControl {
   display: var(--slideshow-visibility); /* Toggles between 'none' and 'flex' */
   justify-content: center;              /* Centers the button horizontally */
-  margin: 15px auto 0;                  /* Adds 15px spacing below the slideshow */
+  margin: 10px auto 0;                  /* Adds Npx spacing below the slideshow */
   width: fit-content;                   /* Keeps the clickable area tight */
 }
 
