@@ -122,13 +122,15 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   transition: color 0.3s ease;
   /* let the text formatting propegate into the button - otherwise default text is used. */
   background: none;
-  border: none;
+  border: 2px solid blue;       /* Adds a clean 2px blue border */
+  border-radius: 6px;           /* Rounds the corners slightly */
   font-family: inherit;
 }
 
 /* 3. Hover effect on the button */
 .endSlideshowControl button:hover {
   color: red;
+  border-color: red;            /* Changes the border color to match the hover text */
   cursor: pointer;
 }
 
