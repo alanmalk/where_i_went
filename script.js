@@ -17,6 +17,7 @@ document.addEventListener('keydown', (event) => {
     prevButton?.click();
   } else if (event.key === 'Escape') {
     endButton?.click();
+  }
 });
 
 theSlideShow.addEventListener('click', () => {
