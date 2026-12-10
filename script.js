@@ -1,8 +1,8 @@
 const theSlideShow = document.getElementById('open_the_slideshow'); // Attach to the first photo.
 const theslideshowContainer = document.getElementById('slideshowVisible');
 const root = document.documentElement; // Targets :root
-const prevButton = document.querySelector('#prev-btn');
-const nextButton = document.querySelector('#next-btn');
+const prevButton = document.querySelector('.prev');
+const nextButton = document.querySelector('.next');
 
 document.addEventListener('keydown', (event) => {
   // Ignore key presses if the user is typing inside a form field
