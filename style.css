@@ -18,6 +18,10 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
     radial-gradient(circle at 50% 80%, rgba(226, 236, 217, 0.85) 0%, transparent 55%), /* Pale sage green */
     radial-gradient(circle at 80% 85%, rgba(243, 217, 229, 0.75) 0%, transparent 85%); /* Subtle blush */
   background-attachment: fixed; /* Keeps the abstract shapes steady while scrolling */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;      /* Prevents iOS Safari from auto-zooming and keeps phone text readable */
+  line-height: 1.5;     /* Adds comfortable vertical breathing room between lines */
+  color: #222222;       /* Softer, less harsh contrast than pure #000000 */
 }
 
 .opening-img { /* Beginner warning - start class with a dot for use with 'class' */
