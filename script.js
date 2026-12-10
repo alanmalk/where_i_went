@@ -3,6 +3,7 @@ const theslideshowContainer = document.getElementById('slideshowVisible');
 const root = document.documentElement; // Targets :root
 const prevButton = document.querySelector('.prev');
 const nextButton = document.querySelector('.next');
+const endButton = document.querySelector('#end-btn');
 
 document.addEventListener('keydown', (event) => {
   // Ignore key presses if the user is typing inside a form field
@@ -10,11 +11,12 @@ document.addEventListener('keydown', (event) => {
     return;
   }
 
-  if (event.key === 'ArrowLeft') {
-    prevButton?.click();
-  } else if (event.key === 'ArrowRight') {
+  if (event.key === 'ArrowRight') {
     nextButton?.click();
-  }
+  } else if (event.key === 'ArrowLeft') {
+    prevButton?.click();
+  } else if (event.key === 'Escape') {
+    endButton?.click();
 });
 
 theSlideShow.addEventListener('click', () => {
