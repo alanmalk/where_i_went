@@ -11,7 +11,6 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   box-sizing: border-box; /* Includes the 20px padding inside the 100vh limit */
   min-height: 100vh;
   /* background */
-  min-height: 100vh;
   background-color: #faf9f6; /* Warm off-white base */
   background-image:
     radial-gradient(circle at 15% 20%, rgba(255, 218, 193, 0.45) 0%, transparent 45%), /* Soft pastel peach/sand */
