@@ -31,6 +31,9 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   width: 100px;
   max-width: 20%;
   height: auto;
+  border-radius: 50%;
+  object-fit: cover;
+  aspect-ratio: 1 / 1; /* Ensures the image stays a perfect circle */
 }
 
 /* Slideshow container */
