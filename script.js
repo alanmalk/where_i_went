@@ -3,7 +3,6 @@ const theslideshowContainer = document.getElementById('slideshowVisible');
 const root = document.documentElement; // Targets :root
 const prevButton = document.querySelector('.prev');
 const nextButton = document.querySelector('.next');
-const endButton = document.querySelector('.endSlideshowControl');
 
 document.addEventListener('keydown', (event) => {
   console.log('Event Listener recorded a keydown event:', event);
@@ -17,7 +16,7 @@ document.addEventListener('keydown', (event) => {
   } else if (event.key === 'ArrowLeft') {
     prevButton?.click();
   } else if (event.key === 'Escape') {
-    endButton?.click();
+    closeBryceSlideshow();
   }
   console.log('Event Listener failed to act on keydown event:', event);
 });
