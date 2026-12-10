@@ -1,6 +1,21 @@
 const theSlideShow = document.getElementById('open_the_slideshow'); // Attach to the first photo.
 const theslideshowContainer = document.getElementById('slideshowVisible');
 const root = document.documentElement; // Targets :root
+const prevButton = document.querySelector('#prev-btn');
+const nextButton = document.querySelector('#next-btn');
+
+document.addEventListener('keydown', (event) => {
+  // Ignore key presses if the user is typing inside a form field
+  if (['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) {
+    return;
+  }
+
+  if (event.key === 'ArrowLeft') {
+    prevButton?.click();
+  } else if (event.key === 'ArrowRight') {
+    nextButton?.click();
+  }
+});
 
 theSlideShow.addEventListener('click', () => {
   root.style.setProperty('--slideshow-visibility', "flex"); 
