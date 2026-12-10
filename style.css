@@ -10,6 +10,15 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   padding: 20px;
   box-sizing: border-box; /* Includes the 20px padding inside the 100vh limit */
   min-height: 100vh;
+  /* background */
+  min-height: 100vh;
+  background-color: #faf9f6; /* Warm off-white base */
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(255, 218, 193, 0.45) 0%, transparent 45%), /* Soft pastel peach/sand */
+    radial-gradient(circle at 85% 25%, rgba(199, 232, 243, 0.45) 0%, transparent 50%), /* Soft pastel sky blue */
+    radial-gradient(circle at 50% 80%, rgba(226, 236, 217, 0.45) 0%, transparent 55%), /* Pale sage green */
+    radial-gradient(circle at 80% 85%, rgba(243, 217, 229, 0.35) 0%, transparent 45%); /* Subtle blush */
+  background-attachment: fixed; /* Keeps the abstract shapes steady while scrolling */
 }
 
 .opening-img { /* Beginner warning - start class with a dot for use with 'class' */
