@@ -3,7 +3,7 @@ const theslideshowContainer = document.getElementById('slideshowVisible');
 const root = document.documentElement; // Targets :root
 const prevButton = document.querySelector('.prev');
 const nextButton = document.querySelector('.next');
-const endButton = document.querySelector('#end-btn');
+const endButton = document.querySelector('.endSlideshowControl');
 
 document.addEventListener('keydown', (event) => {
   // Ignore key presses if the user is typing inside a form field
