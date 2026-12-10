@@ -6,6 +6,7 @@ const nextButton = document.querySelector('.next');
 const endButton = document.querySelector('.endSlideshowControl');
 
 document.addEventListener('keydown', (event) => {
+  console.log('Event Listener recorded a keydown event:', event);
   // Ignore key presses if the user is typing inside a form field
   if (['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) {
     return;
