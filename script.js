@@ -19,6 +19,7 @@ document.addEventListener('keydown', (event) => {
   } else if (event.key === 'Escape') {
     endButton?.click();
   }
+  console.log('Event Listener failed to act on keydown event:', event);
 });
 
 theSlideShow.addEventListener('click', () => {
