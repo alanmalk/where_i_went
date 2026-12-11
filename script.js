@@ -1,8 +1,17 @@
+let activeSlideshow = null;
+
+document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
+  const trigger = wrapper.querySelector('.slideshowtrigger');
+  const container = wrapper.querySelector('.slideshow-container');
+  const prevButton = container.querySelector('.prev');
+  const nextButton = container.querySelector('.next');
+  const closeButton = container.querySelector('.close-slideshow');
+  const slides = container.getElementsByClassName('mySlides');
+  
 const theSlideShow = document.getElementById('open_the_slideshow'); // Attach to the first photo.
 const theslideshowContainer = document.getElementById('slideshowVisible');
 const root = document.documentElement; // Targets :root
-const prevButton = document.querySelector('.prev');
-const nextButton = document.querySelector('.next');
+
 
 document.addEventListener('keydown', (event) => {
   console.log('Event Listener recorded a keydown event:', event);
