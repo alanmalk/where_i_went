@@ -92,6 +92,6 @@ document.addEventListener('keydown', (event) => {
     activeSlideshow.prevButton?.click();
   } else if (event.key === 'Escape') {
     activeSlideshow.close();
-  }
-  console.log('Event Listener failed to act on keydown event:', event);
+  } else {
+  console.log('Event Listener failed to act on keydown event:', event);}
 });
