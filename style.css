@@ -1,9 +1,7 @@
 /* Beginner error ==> NO quotes around attribute values */
 * {box-sizing:border-box}
 
-:root {
-  --slideshow-visibility: none;
-}
+:root { --slideshow-visibility: none; }
 
 body { /* Making adjustments for eventual slide show by shrinking the image later.*/
   margin: 0;
@@ -68,9 +66,7 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
 }
 
 /* Hide the images by default */
-.mySlides {
-  display: none;
-}
+.mySlides { display: none; }
 
 /* Trigger image styling */
 .slideshowtrigger {
@@ -80,9 +76,7 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   border-radius: 6px;
   transition: opacity 0.2s;
 }
-.slideshowtrigger:hover {
-  opacity: 0.85;
-}
+.slideshowtrigger:hover { opacity: 0.85; }
 
 /* Prev & Next buttons */
 .prev, .next {
@@ -97,23 +91,11 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   transition: background-color 0.3s ease;
   user-select: none;
 }
-
-.prev {
-  border-radius: 0 3px 3px 0;
-}
-
-.next {
-  border-radius: 3px 0 0 3px;
-}
-
-.prev:hover, .next:hover {
-  background-color: rgba(0, 0, 0, 0.8);
-}
+.prev { border-radius: 0 3px 3px 0; }
+.next { border-radius: 3px 0 0 3px; }
 
 /* On hover, add a black background color with a little bit see-through */
-.prev:hover, .next:hover {
-  background-color: rgba(0,0,0,0.8);
-}
+.prev:hover, .next:hover { background-color: rgba(0, 0, 0, 0.8); }
 
 /* End button wrapper */
 .endSlideshowControl {
@@ -143,7 +125,6 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   border-color: red;            /* Changes the border color to match the hover text */
   cursor: pointer;
 }
-
 
 /* Caption text */
 .text {
