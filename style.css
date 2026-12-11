@@ -39,15 +39,15 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
 /* Slideshow container */
 .slideshow-container {
   display: var(--slideshow-visibility);
+  flex-wrap: wrap; /* Allows "The End" button to drop to a new line underneath */
   align-items: center; /* Vertically centers them with each other */
-  gap: 0px;           /* Adds space between them (set to 0 for no gap) */
+  justify-content: center;
+  gap: 8px;
   position: relative;
-  max-height: 90vh;
+  max-height: 95vh;
   max-width: 90vw;
-  margin: 0 auto;
-  /* overflow-y: auto; /* Adds a vertical scrollbar only if content overflows */
-  overflow: hidden; /* Hides any scrollbars if content slightly overflows */
-  box-sizing: border-box; /* Ensures padding and borders don't push it over 100% */
+  margin: 12px auto 0;
+  overflow: hidden;
 }
 
 .slideshow-container img {
@@ -115,11 +115,12 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   background-color: rgba(0,0,0,0.8);
 }
 
-/* 1. Positions and centers the wrapper div below the slideshow */
+/* End button wrapper */
 .endSlideshowControl {
   display: var(--slideshow-visibility); /* Toggles between 'none' and 'flex' */
-  justify-content: center;              /* Centers the button horizontally */
-  margin: 10px auto 0;                  /* Adds Npx spacing below the slideshow */
+  justify-content: center;              /* Toggles between 'none' and 'flex' */
+  flex-basis: 100%; /* Forces this row onto a full line underneath the slide */
+  margin: 8px auto 0;                   /* Adds Npx spacing below the slideshow */
   width: fit-content;                   /* Keeps the clickable area tight */
 }
 
