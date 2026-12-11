@@ -12,13 +12,12 @@
 <h5 align="center">Last Updated December 10, 2026</h5>
 <img class="opening-img" src="AccessoryPhotos/DUAC_pin.jpg" alt="The DUAC leader pin close-up photo.">
 <br>
-Late summer 2026.<br />
-Campground Hosting in Bryce Canyon NP.  Click on the photo to start the slide show.<br />
-<!-- 1. The Trigger Image (Click this to start) -->
-<img id="open_the_slideshow" src="photos/small_bryce/BryceAI_image.jpg" class="slideshowtrigger" alt="Open Slideshow by clicking this image.">
-
-<!-- 2. The Fullscreen Slideshow Modal -->
-<div>
+<!-- ================= SLIDESHOW 1 ================= -->
+<div class="slideshow-wrapper">
+	Late summer 2026.<br />
+	Campground Hosting in Bryce Canyon NP.  Click on the photo to start the slide show.<br />
+	<!-- 1. The Trigger Image (Click this to start) -->
+	<img id="open_the_slideshow" src="photos/small_bryce/BryceAI_image.jpg" class="slideshowtrigger" alt="Open Slideshow by clicking this image.">
   	<!-- Slideshow container -->
   	<div id="slideshowVisible" class="slideshow-container">
 		<!-- Prev button -->
@@ -110,15 +109,15 @@ Campground Hosting in Bryce Canyon NP.  Click on the photo to start the slide sh
 	  	</div>
 
   		<!-- Next button -->
-		<button class="next" onclick="plusSlides(1)">&#10095;</button>
-	</div>
-</div>
+    	<button class="next">❯</button>
+    	<div class="endSlideshowControl">
+      		<button type="button" class="close-slideshow">The End</button>
+		</div>
+    </div> <!-- end container -->
+</div> <!-- end wrapper -->
 <br>
-<div class="endSlideshowControl">
-	<span><button type="button" onclick="closeBryceSlideshow()">The End</button></span>
-</div>
-<br>
-<div>
+<!-- ================= SLIDESHOW 2 ================= -->
+<div class="slideshow-wrapper">
 	Bryce Canyon NP: Daily activities - recreating, touristing, park duties, etc.  Click on the campsite photo.<br />
 	<img id="open_the_slideshow" src="AccessoryPhotos/BryceAI_camping.jpg" class="slideshowtrigger" alt="Open the Activities lideshow by clicking this image.">
 
@@ -133,8 +132,13 @@ Campground Hosting in Bryce Canyon NP.  Click on the photo to start the slide sh
 	    	<img src="photos/dailyactivities/Bryce Canyon - 1.4.jpeg" class="Bryce_img" alt="Bryce Daily Activities photo 1.4">
 	    	<span>Driving through the Park? <br>This is usually what you see first when getting out of the car.</span>
 	  	</div>
-	</div>
-</div>
+  		<!-- Next button -->
+    	<button class="next">❯</button>
+    	<div class="endSlideshowControl">
+      		<button type="button" class="close-slideshow">The End</button>
+		</div>
+    </div> <!-- end container -->
+</div> <!-- end wrapper -->
 
 <p>&nbsp;</p>
 <script src="script.js" defer></script>
