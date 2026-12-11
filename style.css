@@ -111,16 +111,36 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   color: blue;
   font-size: 24px;
   padding: 8px 12px;
-  transition: color 0.3s ease;
+  /* transition: color 0.3s ease; */
   /* let the text formatting propegate into the button - otherwise default text is used. */
-  background: none;
+  background: transparent;
+ /* background: none; */
+  overflow: hidden;
+  transition: transform 0.15s ease, opacity 0.15s ease;
   border: 2px solid blue;       /* Adds a clean 2px blue border */
   border-radius: 6px;           /* Rounds the corners slightly */
   font-family: inherit;
 }
 
+  .endSlideshowControl img {
+    height: 30px;
+    width: auto;
+    display: block;
+  }
+
+  .endSlideshowControl:active {
+    transform: scale(0.98);
+  }
+
+  .endSlideshowControl:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
+  }
+
 /* 3. Hover effect on the button */
 .endSlideshowControl button:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
   color: red;
   border-color: red;            /* Changes the border color to match the hover text */
   cursor: pointer;
