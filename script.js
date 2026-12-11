@@ -1,6 +1,5 @@
 let activeSlideshow = null;
-
-  let slideIndex = 1;
+let slideIndex = 1;
 document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
   const trigger = wrapper.querySelector('.slideshowtrigger');
   const container = wrapper.querySelector('.slideshow-container');
@@ -9,6 +8,17 @@ document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
   const closeButton = container.querySelector('.close-slideshow');
   const slides = container.getElementsByClassName('mySlides');
 
+  // Automatically create and populate "1 / N" counter badges
+  Array.from(slides).forEach((slide, index) => {
+    let numberText = slide.querySelector('.numbertext');
+    if (!numberText) {
+      numberText = document.createElement('div');
+      numberText.className = 'numbertext';
+      slide.prepend(numberText);
+    }
+    numberText.textContent = `${index + 1} / ${slides.length}`;
+  });
+  
   function showSlides(n) {
     if (slides.length === 0) return;
     if (n > slides.length) slideIndex = 1;
