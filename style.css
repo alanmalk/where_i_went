@@ -117,13 +117,13 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
  /* background: none; */
   overflow: hidden;
   transition: transform 0.15s ease, opacity 0.15s ease;
-  border: 2px solid blue;       /* Adds a clean 2px blue border */
+  border: 4px solid blue;       /* Adds a clean 2px blue border */
   border-radius: 6px;           /* Rounds the corners slightly */
   font-family: inherit;
 }
 
   .endSlideshowControl img {
-    height: 30px;
+    height: 100px;
     width: auto;
     display: block;
   }
@@ -134,7 +134,7 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
 
   .endSlideshowControl:focus-visible {
     outline: 2px solid #ffffff;
-    outline-offset: 2px;
+    outline-offset: 0px;
   }
 
 /* 3. Hover effect on the button */
