@@ -38,11 +38,6 @@ document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
     showSlides(slideIndex += n);
   }
   
-  // Thumbnail image controls
-  function currentSlide(n) {
-    showSlides(slideIndex = n);
-  }
-
   function closeAnySlideshow() {
     slideIndex = 1;
     showSlides(slideIndex);
