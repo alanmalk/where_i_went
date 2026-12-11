@@ -1,5 +1,5 @@
 let activeSlideshow = null;
-let slideIndex = 1;
+
 document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
   const trigger = wrapper.querySelector('.slideshowtrigger');
   const container = wrapper.querySelector('.slideshow-container');
@@ -8,6 +8,8 @@ document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
   const closeButton = container.querySelector('.close-slideshow');
   const slides = container.getElementsByClassName('mySlides');
 
+  let slideIndex = 1;
+  
   // Automatically create and populate "1 / N" counter badges
   Array.from(slides).forEach((slide, index) => {
     let numberText = slide.querySelector('.numbertext');
@@ -30,33 +32,16 @@ document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
     slides[slideIndex - 1].style.display = 'block';
     console.log('SlideIndex is now:', slideIndex);
   }
-  
-document.addEventListener('keydown', (event) => {
-  console.log('Event Listener recorded a keydown event:', event);
-  // Ignore key presses if the user is typing inside a form field
-  if (['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) {
-    return;
-  }
-  if (event.key === 'ArrowRight') {
-    nextButton?.click();
-  } else if (event.key === 'ArrowLeft') {
-    prevButton?.click();
-  } else if (event.key === 'Escape') {
-    closeBryceSlideshow();
-  }
-  console.log('Event Listener failed to act on keydown event:', event);
-});
 
   // Next control
   function plusSlides(n) {
     showSlides(slideIndex += n);
   }
   
-// Thumbnail image controls
-function currentSlide(n) {
-  showSlides(slideIndex = n);
-}
-
+  // Thumbnail image controls
+  function currentSlide(n) {
+    showSlides(slideIndex = n);
+  }
 
   function closeAnySlideshow() {
     slideIndex = 1;
@@ -74,7 +59,7 @@ function currentSlide(n) {
       activeSlideshow.close();
     }
 
-    // Set the CSS variable on THIS container instead of :root
+    showSlides(slideIndex);
     container.style.setProperty('--slideshow-visibility', 'flex');
     activeSlideshow = { nextButton, prevButton, close: closeAnySlideshow };
 
@@ -90,4 +75,23 @@ function currentSlide(n) {
   prevButton?.addEventListener('click', () => plusSlides(-1));
   nextButton?.addEventListener('click', () => plusSlides(1));
   closeButton?.addEventListener('click', closeAnySlideshow);
-)};
+});
+
+// Single global keyboard listener targeting only the active slideshow
+document.addEventListener('keydown', (event) => {
+  if (!activeSlideshow) return;
+  console.log('Event Listener recorded a keydown event:', event);
+  // Ignore key presses if the user is typing inside a form field
+  if (['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) {
+    return;
+  }
+
+  if (event.key === 'ArrowRight') {
+    activeSlideshow.nextButton?.click();
+  } else if (event.key === 'ArrowLeft') {
+    activeSlideshow.prevButton?.click();
+  } else if (event.key === 'Escape') {
+    activeSlideshow.close();
+  }
+  console.log('Event Listener failed to act on keydown event:', event);
+});
