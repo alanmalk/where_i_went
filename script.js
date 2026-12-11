@@ -80,4 +80,4 @@ function currentSlide(n) {
   prevButton?.addEventListener('click', () => plusSlides(-1));
   nextButton?.addEventListener('click', () => plusSlides(1));
   closeButton?.addEventListener('click', closeAnySlideshow);
-}
+)};
