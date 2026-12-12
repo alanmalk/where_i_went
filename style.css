@@ -110,36 +110,43 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
 .endSlideshowControl button {
   color: blue;
   font-size: 24px;
-  padding: 2px 2px;
+  padding: 2px;
   /* transition: color 0.3s ease; */
   /* let the text formatting propegate into the button - otherwise default text is used. */
   background: transparent;
- /* background: none; */
   overflow: hidden;
   transition: transform 0.15s ease, opacity 0.15s ease;
   border: 4px solid blue;       /* Adds a clean 2px blue border */
   border-radius: 6px;           /* Rounds the corners slightly */
   font-family: inherit;
+  outline: none;
+  user-select: none;
+  -webkit-user-select: none; /* Required for Safari (Mac & iPhone/iPad) */
+  -webkit-tap-highlight-color: transparent; /* Prevents mobile/touch gray flash */
 }
 
   .endSlideshowControl img {
     height: 60px;
     width: auto;
     display: block;
+    pointer-events: none;      /* Prevents the image itself from being highlighted/dragged */
+    user-select: none;
+    -webkit-user-select: none;
   }
 
   .endSlideshowControl:active {
     transform: scale(0.98);
+    background-color: transparent;
   }
 
+  .endSlideshowControl:focus,
   .endSlideshowControl:focus-visible {
-    outline: 2px solid #ffffff;
+    outline: none;
     outline-offset: 0px;
   }
 
 /* 3. Hover effect on the button */
 .endSlideshowControl button:hover {
-  opacity: 0.9;
   transform: scale(1.02);
   color: red;
   border-color: red;            /* Changes the border color to match the hover text */
@@ -166,10 +173,6 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   position: absolute;
   top: 0;
   background: rgba(0, 0, 0, 0.4);
-}
-
-.active:hover {
-  background-color: #717171;
 }
 
 .fade { /* Fading animation */
