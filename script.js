@@ -1,6 +1,7 @@
 
 
 let activeSlideshow = null;
+const allTriggers = document.querySelectorAll('.triggerWrapper');
 
 document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
   const trigger = wrapper.querySelector('.slideshowtrigger');
@@ -45,7 +46,6 @@ document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
     showSlides(slideIndex);
     container.style.setProperty('--slideshow-visibility', 'none');
     container.style.display = 'none';
-    if (triggerWrapper) triggerWrapper.style.display = 'block';
 
     // Show ALL trigger wrappers again
     allTriggers.forEach((tw) => {
