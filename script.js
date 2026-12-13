@@ -19,7 +19,22 @@ document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
       slide.prepend(numberText);
     }
     numberText.textContent = `${index + 1} / ${slides.length}`;
+  }); // end .slideshow-wrapper 
+
+document.querySelectorAll('.slideshowtrigger').forEach(trigger => {
+  trigger.addEventListener('click', function() {
+    // 1. Find the main wrapper for this specific slideshow
+    const mainWrapper = this.closest('.slideshowWrapper');
+    
+    // 2. Hide the trigger text and poster image
+    const triggerWrapper = mainWrapper.querySelector('.triggerWrapper');
+    triggerWrapper.style.display = 'none';
+    
+    // 3. Show the slideshow container (you likely already have code doing this)
+    const slideshowContainer = mainWrapper.querySelector('.slideshow-container');
+    slideshowContainer.style.display = 'block'; 
   });
+});
   
   function showSlides(n) {
     if (slides.length === 0) return;
