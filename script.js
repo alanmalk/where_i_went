@@ -1,11 +1,8 @@
-
-
 let activeSlideshow = null;
 const allTriggers = document.querySelectorAll('.triggerWrapper');
 
 document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
   const trigger = wrapper.querySelector('.slideshowtrigger');
-  const triggerWrapper = wrapper.querySelector('.triggerWrapper');
   const container = wrapper.querySelector('.slideshow-container');
   const prevButton = container.querySelector('.prev');
   const nextButton = container.querySelector('.next');
