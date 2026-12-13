@@ -60,13 +60,18 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   user-select: none;
 }
 
+/* Anchors the right edge of Prev to the left edge of the container */
 .prev {
-  left: 0;
+  right: 100%;
+  margin-right: 8px;      /* Clean gap between arrow and photo */
+  border-radius: 4px;
 }
 
+/* Anchors the left edge of Next to the right edge of the container */
 .next {
-  right: 0;
-  border-radius: 4px 0 0 4px;
+  left: 100%;
+  margin-left: 8px;       /* Clean gap between arrow and photo */
+  border-radius: 4px;
 }
 
 .prev:hover,
@@ -84,7 +89,11 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   object-fit: contain; /* Keeps the full image visible without stretching/cropping */
 }
 
+/* Keeps long captions from stretching the container wider than the photo */
 .slideshow-container span {
+  display: block;
+  width: 0;
+  min-width: 100%;        /* Forces caption width to match the image width */
   color: blue;
   font-size: 24px;
   padding: 8px 12px;
