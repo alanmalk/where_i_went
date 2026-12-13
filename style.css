@@ -68,6 +68,10 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
 /* Hide the images by default */
 .mySlides { display: none; }
 
+.triggerWrapper { /* basically the default - FYI */
+  display: block;
+}
+
 /* Trigger image styling */
 .slideshowtrigger {
   max-width: 15%;
