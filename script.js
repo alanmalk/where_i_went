@@ -47,6 +47,11 @@ document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
     container.style.display = 'none';
     if (triggerWrapper) triggerWrapper.style.display = 'block';
 
+    // Show ALL trigger wrappers again
+    allTriggers.forEach((tw) => {
+      tw.style.display = 'block';
+    });
+    
     if (activeSlideshow?.close === closeAnySlideshow) {
       activeSlideshow = null;
     }
@@ -59,7 +64,10 @@ document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
       activeSlideshow.close();
     }
 
-    if (triggerWrapper) triggerWrapper.style.display = 'none';
+    allTriggers.forEach((tw) => { // Hide ALL trigger wrappers on the page
+      tw.style.display = 'none';
+    });
+
     container.style.display = 'block';
     container.style.setProperty('--slideshow-visibility', 'flex');
 
@@ -71,7 +79,7 @@ document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
       block: 'center',
       inline: 'center'
     });
-  }
+  } // end function openAnySlideshow()
 
   // Event Listeners scoped to this specific slideshow
   trigger?.addEventListener('click', openAnySlideshow);
