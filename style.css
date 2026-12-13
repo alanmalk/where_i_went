@@ -36,8 +36,10 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
 
 /* Slideshow container */
 .slideshow-container {
-  position: relative; /* Anchors the absolute prev/next buttons */
-  max-width: 800px;   /* Adjust to match your preferred image width */
+  position: relative;      /* Anchors the absolute prev/next buttons */
+  display: none;          /* Hidden until JS opens the slideshow */
+  width: fit-content;     /* Shrink-wraps the container to the exact width of the current image */
+  max-width: 800px;        /* Preferred image width */
   margin: auto;
 }
 
