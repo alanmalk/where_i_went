@@ -17,9 +17,10 @@ document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
       numberText = document.createElement('div');
       numberText.className = 'numbertext';
       slide.prepend(numberText);
-    }
+    } // end !numberText
     numberText.textContent = `${index + 1} / ${slides.length}`;
-  }); // end .slideshow-wrapper 
+  }); // end Array
+}); // end .slideshow-wrapper
 
 document.querySelectorAll('.slideshowtrigger').forEach(trigger => {
   trigger.addEventListener('click', function() {
