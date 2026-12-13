@@ -39,7 +39,7 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   position: relative;      /* Anchors the absolute prev/next buttons */
   display: none;          /* Hidden until JS opens the slideshow */
   width: fit-content;     /* Shrink-wraps the container to the exact width of the current image */
-  max-width: 800px;        /* Preferred image width */
+  max-width: calc(100% - 100px); /* Leaves room on mobile screens for arrows */
   margin: auto;
 }
 
