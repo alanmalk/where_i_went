@@ -28,6 +28,16 @@
   	<div class="slideshow-container">
 		<!-- Prev button -->
 		<button type="button" class="prev">&#10094;</button>
+
+		<div id="slideshow_one-placeholder"></div>
+
+		<script>
+		  fetch('slideshow_one.html')
+		    .then(response => response.text())
+		    .then(data => {
+		      document.getElementById('slideshow_one-placeholder').innerHTML = data;
+		    });
+		</script>
 	  
 	  	<!-- Full-width images with number and caption text -->
 		<!--
