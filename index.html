@@ -10,7 +10,7 @@
 <body>
 
 <div class="page-header">
-  <h2 style="text-align: center;">Welcome to Alan's home page. 14.2.0</h2>
+  <h2 style="text-align: center;">Welcome to Alan's home page. 14.2.1</h2>
   <h5 style="text-align: center;">Last Updated December 13, 2026</h5>
   <img class="opening-img" src="photos/AccessoryPhotos/DUAC_pin.jpg" alt="The DUAC leader pin close-up photo.">
 </div>
@@ -26,27 +26,18 @@
 	
   	<!-- Slideshow container -->
   	<div class="slideshow-container">
-		<!-- Prev button -->
-		<button type="button" class="prev">&#10094;</button>
-
-		<!-- Full-width images with number and caption text -->
+		<!-- script.js automatically loads slideshow_one.html here -->
 		<div id="slideshow_one-placeholder"></div>
 
-		<script>
-		  fetch('slideshow_one.html')
-		    .then(response => response.text())
-		    .then(data => {
-		      document.getElementById('slideshow_one-placeholder').innerHTML = data;
-		    });
-		</script>
-	  
-  		<!-- Next button -->
-    	<button type="button" class="next">❯</button>
-		<!-- End show button -->
+		<!-- Controls bar -->
 		<div class="endSlideshowControl">
-  			<button type="button" class="close-slideshow" aria-label="The End (Press Escape to exit)">
-    			<img src="photos/AccessoryPhotos/Esc_End.jpg" alt="The End - ESC to exit.">
-  			</button>
+			<button type="button" class="prev" aria-label="Previous slide">❮</button>
+			
+			<button type="button" class="close-slideshow" aria-label="The End (Press Escape to exit)">
+				<img src="photos/AccessoryPhotos/Esc_End.jpg" alt="The End - ESC to exit.">
+			</button>
+			
+			<button type="button" class="next" aria-label="Next slide">❯</button>
 		</div>
     </div> <!-- end container -->
 </div> <!-- end wrapper -->
@@ -60,9 +51,6 @@
 
   	<!-- Slideshow container -->
   	<div class="slideshow-container">
-		<!-- Prev button -->
-		<button type="button" class="prev">&#10094;</button>
-	  
 	  	<!-- Full-width images with number and caption text -->
 	  	<div class="mySlides fade">
 	    	<div class="numbertext"></div> <!-- javascript fills in the slide counter and total -->
@@ -82,11 +70,8 @@
 	    	<span>This is a happy raven!</span>
 	  	</div>
 
-		
-		<!-- Full-width images with number and caption text -->
-		<!-- This takes place prior to the javascript running to populate all the slides, not just the hard-coded ones -->
+		<!-- script.js automatically loads slideshow_two.html here -->
 		<div id="slideshow_two-placeholder"></div>
-
 
 		<div class="mySlides fade">
 	    	<div class="numbertext"></div>
@@ -94,22 +79,15 @@
 			<span>It's hard to say Goodbye.  We will be back.</span>
 		</div>
 
-
-		<!-- End show button -->
+		<!-- Controls bar -->
 		<div class="endSlideshowControl">
+			<button type="button" class="prev" aria-label="Previous slide">❮</button>
 			
-<!-- Controls bar (replaces separate prev/next buttons) -->
-<div class="endSlideshowControl">
-  <button type="button" class="prev" aria-label="Previous slide">❮</button>
-  
-  <button type="button" class="close-slideshow" aria-label="The End (Press Escape to exit)">
-    <img src="photos/AccessoryPhotos/Esc_End.jpg" alt="The End - ESC to exit.">
-  </button>
-  
-  <button type="button" class="next" aria-label="Next slide">❯</button>
-</div>
-
-
+			<button type="button" class="close-slideshow" aria-label="The End (Press Escape to exit)">
+				<img src="photos/AccessoryPhotos/Esc_End.jpg" alt="The End - ESC to exit.">
+			</button>
+			
+			<button type="button" class="next" aria-label="Next slide">❯</button>
 		</div>
     </div> <!-- end container -->
 </div> <!-- end wrapper -->
