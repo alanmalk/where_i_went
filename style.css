@@ -94,7 +94,7 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   display: block;
   width: 0;
   min-width: 100%;        /* Forces caption width to match the image width */
-  color: blue;
+  color: green;
   font-size: 24px;
   padding: 8px 12px;
   text-align: center;
@@ -174,7 +174,7 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
 
 /* Caption text */
 .text {
-  color: blue;
+  color: pink;
   font-size: 18px;
   padding: 8px 12px;
   position: absolute;
