@@ -45,7 +45,8 @@ function closeAnySlideshow() {
     showSlides(slideIndex);
     container.style.setProperty('--slideshow-visibility', 'none');
     container.style.display = 'none';
-  
+
+    document.documentElement.style.setProperty('--slideshow-visibility', 'none');
     document.body.classList.remove('slideshow-active'); // Restores header & triggers
 
     // Show ALL trigger wrappers and the page header again
@@ -66,6 +67,7 @@ function closeAnySlideshow() {
       activeSlideshow.close();
     }
 
+    document.documentElement.style.setProperty('--slideshow-visibility', 'flex');
     document.body.classList.add('slideshow-active'); // Immediately hides header & triggers
 
     container.style.display = 'block';
