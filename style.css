@@ -46,15 +46,15 @@ body.slideshow-active .triggerWrapper {
 
 .slideshow-container {
   position: fixed;
-  top: 12px;              /* Pins the top of the image near the top edge (use 0 for flush) */
-  left: 50%;
-  transform: translateX(-50%); /* Centers the shrink-wrapped container horizontally */
+  top: 12px;              /* Pins the top of the image near the top edge */
+  left: 0;
+  right: 0;
+  margin: 0 auto;         /* Centers horizontally */
   display: none;          /* Hidden until JS sets display: block */
-  width: fit-content;     /* Keeps container shrink-wrapped to the image width for next/prev arrows */
+  width: fit-content;     /* Keeps container shrink-wrapped to image width for prev/next arrows */
   max-width: calc(100% - 100px); /* Leaves room on mobile screens for prev/next arrows */
   z-index: 999;
 }
-
 
 .prev,
 .next {
