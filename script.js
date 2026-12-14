@@ -45,6 +45,8 @@ function closeAnySlideshow() {
     showSlides(slideIndex);
     container.style.setProperty('--slideshow-visibility', 'none');
     container.style.display = 'none';
+  
+    document.body.classList.remove('slideshow-active'); // Restores header & triggers
 
     // Show ALL trigger wrappers and the page header again
     allTriggers.forEach((tw) => {
@@ -64,6 +66,11 @@ function closeAnySlideshow() {
       activeSlideshow.close();
     }
 
+    document.body.classList.add('slideshow-active'); // Immediately hides header & triggers
+
+    container.style.display = 'block';
+    container.style.setProperty('--slideshow-visibility', 'flex');
+
     allTriggers.forEach((tw) => { // Hide ALL trigger wrappers on the page
       tw.style.display = 'none';
     });
@@ -75,6 +82,35 @@ function closeAnySlideshow() {
     showSlides(slideIndex);
     activeSlideshow = { nextButton, prevButton, close: closeAnySlideshow };
   }
+
+
+ function closeAnySlideshow() {
+    slideIndex = 1;
+    showSlides(slideIndex);
+    container.style.setProperty('--slideshow-visibility', 'none');
+    container.style.display = 'none';
+
+    document.body.classList.remove('slideshow-active'); // Restores header & triggers
+
+    if (activeSlideshow?.close === closeAnySlideshow) {
+      activeSlideshow = null;
+    }
+  }
+
+  function openAnySlideshow() {
+    if (activeSlideshow && activeSlideshow.close !== closeAnySlideshow) {
+      activeSlideshow.close();
+    }
+
+    document.body.classList.add('slideshow-active'); // Immediately hides header & triggers
+
+    container.style.display = 'block';
+    container.style.setProperty('--slideshow-visibility', 'flex');
+
+    showSlides(slideIndex);
+    activeSlideshow = { nextButton, prevButton, close: closeAnySlideshow };
+  }
+  
 
   // Event Listeners scoped to this specific slideshow
   trigger?.addEventListener('click', openAnySlideshow);
