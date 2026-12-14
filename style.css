@@ -22,6 +22,11 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   color: #222222;       /* Softer, less harsh contrast than pure #000000 */
 }
 
+body.slideshow-active .page-header,
+body.slideshow-active .triggerWrapper {
+  display: none !important;
+}
+
 .page-header,
 .triggerWrapper {
   display: block;
