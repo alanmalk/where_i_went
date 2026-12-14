@@ -22,6 +22,11 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   color: #222222;       /* Softer, less harsh contrast than pure #000000 */
 }
 
+.page-header,
+.triggerWrapper {
+  display: block;
+}
+
 .opening-img { /* Beginner warning - start class with a dot for use with 'class' */
   display: block;
   margin-left: auto;
@@ -85,18 +90,6 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
 .slideshow-container img { /* Shrinks the image enough so the caption (span) above it doesn't collide with the fixed exit button */
   max-height: calc(100vh - 180px);  /* Fallback */
   max-height: calc(100svh - 180px); /* Prevents jump on mobile scroll; leaves room for caption + fixed button */
-  max-width: 100%;
-  display: block;
-  width: auto;
-  height: auto;
-  object-fit: contain;
-}
-
-
-/* Shrinks the image enough so the caption (span) above it doesn't collide with the fixed exit button */
-.slideshow-container img {
-  max-height: calc(100vh - 180px);
-  max-height: calc(100svh - 180px);
   max-width: 100%;
   display: block;
   width: auto;
@@ -172,7 +165,7 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   }
 
   .endSlideshowControl:active {
-    translateX(-50%) scale(0.98);
+    transform: translateX(-50%) scale(0.98);
     background-color: transparent;
   }
 
@@ -189,19 +182,6 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   border-color: red;            /* Changes the border color to match the hover text */
   cursor: pointer;
 }
-
-/* Caption text 
-.text {
-  color: pink;
-  font-size: 18px;
-  padding: 8px 12px;
-  position: absolute;
-  bottom: -24px;
-  width: 100%;
-  left: 20%;
-  text-align: left;
-}
-*/
 
 /* Number text (1/3 etc) */
 .numbertext {
