@@ -1,5 +1,7 @@
 let activeSlideshow = null;
 const allTriggers = document.querySelectorAll('.triggerWrapper');
+const pageHeader = document.querySelector('.page-header'); // 1. Grab the header wrapper
+
 
 document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
   const trigger = wrapper.querySelector('.slideshowtrigger');
@@ -38,16 +40,17 @@ document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
     showSlides((slideIndex += n));
   }
 
-  function closeAnySlideshow() {
+function closeAnySlideshow() {
     slideIndex = 1;
     showSlides(slideIndex);
     container.style.setProperty('--slideshow-visibility', 'none');
     container.style.display = 'none';
 
-    // Show ALL trigger wrappers again
+    // Show ALL trigger wrappers and the page header again
     allTriggers.forEach((tw) => {
       tw.style.display = 'block';
     });
+    if (pageHeader) pageHeader.style.display = 'block'; // 2. Restore header on exit
     
     if (activeSlideshow?.close === closeAnySlideshow) {
       activeSlideshow = null;
@@ -64,19 +67,14 @@ document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
     allTriggers.forEach((tw) => { // Hide ALL trigger wrappers on the page
       tw.style.display = 'none';
     });
+    if (pageHeader) pageHeader.style.display = 'none'; // 3. Hide header while slideshow is open
 
     container.style.display = 'block';
     container.style.setProperty('--slideshow-visibility', 'flex');
 
     showSlides(slideIndex);
     activeSlideshow = { nextButton, prevButton, close: closeAnySlideshow };
-
-    container.scrollIntoView({
-      behavior: 'smooth',
-      block: 'center',
-      inline: 'center'
-    });
-  } // end function openAnySlideshow()
+  }
 
   // Event Listeners scoped to this specific slideshow
   trigger?.addEventListener('click', openAnySlideshow);
