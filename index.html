@@ -82,15 +82,11 @@
 	    	<span>This is a happy raven!</span>
 	  	</div>
 
+		
 		<!-- Full-width images with number and caption text -->
+		<!-- This takes place prior to the javascript running to populate all the slides, not just the hard-coded ones -->
 		<div id="slideshow_two-placeholder"></div>
-		<script>
-		  fetch('slideshow_two.html')
-		    .then(response => response.text())
-		    .then(data => {
-		      document.getElementById('slideshow_two-placeholder').outerHTML = data;
-		    });
-		</script>
+
 
 		<div class="mySlides fade">
 	    	<div class="numbertext"></div>
