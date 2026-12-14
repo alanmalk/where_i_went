@@ -22,6 +22,28 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   color: #222222;       /* Softer, less harsh contrast than pure #000000 */
 }
 
+/* Old-fashioned silver screen theater look when slideshow is open */
+body.slideshow-active {
+  background-color: #0e0e10; /* Deep theater blackout */
+  background-image:
+    /* Projector beam spotlight glowing onto the screen */
+    radial-gradient(ellipse at 50% 35%, rgba(235, 240, 245, 0.22) 0%, rgba(180, 190, 200, 0.08) 45%, transparent 72%),
+    /* Subtle dark theater vignette around the edges */
+    radial-gradient(circle at 50% 50%, transparent 45%, rgba(0, 0, 0, 0.92) 100%);
+  color: #e6e6e6;
+}
+
+/* Make the caption pop cleanly against the dark silver screen backdrop */
+body.slideshow-active .slideshow-container span {
+  color: #f0f0f0;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+}
+
+/* Optional: Give the photo itself a subtle silver-screen glow/frame */
+body.slideshow-active .slideshow-container img {
+  box-shadow: 0 0 40px rgba(220, 230, 240, 0.25), 0 8px 24px rgba(0, 0, 0, 0.85);
+}
+
 body.slideshow-active .page-header,
 body.slideshow-active .triggerWrapper {
   display: none !important;
