@@ -34,14 +34,17 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   aspect-ratio: 1 / 1; /* Ensures the image stays a perfect circle */
 }
 
-/* Slideshow container */
 .slideshow-container {
-  position: relative;      /* Anchors the absolute prev/next buttons */
-  display: none;          /* Hidden until JS opens the slideshow */
-  width: fit-content;     /* Shrink-wraps the container to the exact width of the current image */
-  max-width: calc(100% - 100px); /* Leaves room on mobile screens for arrows */
-  margin: auto;
+  position: fixed;
+  top: 12px;              /* Pins the top of the image near the top edge (use 0 for flush) */
+  left: 50%;
+  transform: translateX(-50%); /* Centers the shrink-wrapped container horizontally */
+  display: none;          /* Hidden until JS sets display: block */
+  width: fit-content;     /* Keeps container shrink-wrapped to the image width for next/prev arrows */
+  max-width: calc(100% - 100px); /* Leaves room on mobile screens for prev/next arrows */
+  z-index: 999;
 }
+
 
 .prev,
 .next {
