@@ -2,6 +2,19 @@ let activeSlideshow = null;
 const allTriggers = document.querySelectorAll('.triggerWrapper');
 const pageHeader = document.querySelector('.page-header'); // 1. Grab the header wrapper
 
+// This script will run before the slide images in the html file are loaded, for total counts
+document.addEventListener("DOMContentLoaded", () => {
+  const placeholder = document.getElementById("slideshow_two-placeholder");
+
+  fetch("slideshow_two.html")
+    .then(response => response.text())
+    .then(data => {
+      placeholder.outerHTML = data;
+      // Now all slides exist in the DOM — run your slideshow setup/numbering here!
+      initSlideshows(); 
+    })
+    .catch(err => console.error("Failed to load slides:", err));
+});
 
 document.querySelectorAll('.slideshow-wrapper').forEach((wrapper) => {
   const trigger = wrapper.querySelector('.slideshowtrigger');
