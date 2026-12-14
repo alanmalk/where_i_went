@@ -116,10 +116,6 @@ body.slideshow-active .triggerWrapper {
 /* Hide the images by default */
 .mySlides { display: none; }
 
-.triggerWrapper { /* basically the default - FYI */
-  display: block;
-}
-
 /* Trigger image styling */
 .slideshowtrigger {
   max-width: 15%;
