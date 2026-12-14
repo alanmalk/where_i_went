@@ -79,9 +79,21 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   background-color: rgba(0, 0, 0, 0.85);
 }
 
-.slideshow-container img {
+.slideshow-container img { /* Shrinks the image enough so the caption (span) above it doesn't collide with the fixed exit button */
   max-height: calc(100vh - 180px);  /* Fallback */
   max-height: calc(100svh - 180px); /* Prevents jump on mobile scroll; leaves room for caption + fixed button */
+  max-width: 100%;
+  display: block;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+
+/* Shrinks the image enough so the caption (span) above it doesn't collide with the fixed exit button */
+.slideshow-container img {
+  max-height: calc(100vh - 180px);
+  max-height: calc(100svh - 180px);
   max-width: 100%;
   display: block;
   width: auto;
