@@ -88,14 +88,14 @@
 		  fetch('slideshow_two.html')
 		    .then(response => response.text())
 		    .then(data => {
-		      document.getElementById('slideshow_two-placeholder').innerHTML = data;
+		      document.getElementById('slideshow_two-placeholder').outerHTML = data;
 		    });
 		</script>
 
 		<div class="mySlides fade">
 	    	<div class="numbertext"></div>
 	    	<img src="photos/dailyactivities/Bryce Canyon - 930.jpeg" class="Bryce_img" alt="Bryce Daily Activities photo 930">
-			<span>Its hard to say Goodby.  We will be back.</span>
+			<span>It's hard to say Goodbye.  We will be back.</span>
 		</div>
 
   		<!-- End of Show button -->
