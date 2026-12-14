@@ -80,13 +80,13 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
 }
 
 .slideshow-container img {
-  max-height: calc(80vh - 80px); /* Example: 80px header/margin space */
-  max-height: calc(80dvh - 40px); /* Dynamic viewport height: accounts for mobile browser address bars */
+  max-height: calc(100vh - 180px);  /* Fallback */
+  max-height: calc(100svh - 180px); /* Prevents jump on mobile scroll; leaves room for caption + fixed button */
   max-width: 100%;
-  display: block;  /* Removes the tiny bottom whitespace gap under images */ 
+  display: block;
   width: auto;
   height: auto;
-  object-fit: contain; /* Keeps the full image visible without stretching/cropping */
+  object-fit: contain;
 }
 
 /* Keeps long captions from stretching the container wider than the photo */
@@ -117,12 +117,15 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
 }
 .slideshowtrigger:hover { opacity: 0.85; }
 
-.endSlideshowControl { /* End button wrapper */
-  display: var(--slideshow-visibility); /* Toggles between 'none' and 'flex' */
-  justify-content: center;              /* Toggles between 'none' and 'flex' */
-  flex-basis: 100%; /* Forces this row onto a full line underneath the slide */
-  margin: 8px auto 0;                   /* Adds Npx spacing below the slideshow */
-  width: fit-content;                   /* Keeps the clickable area tight */
+.endSlideshowControl {                  /* End button wrapper */
+  display: var(--slideshow-visibility); /* Remains 'none' until JS sets 'flex' */
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);          /* Centers the wrapper horizontally */
+  z-index: 1000;
+  margin: 0;
+  width: fit-content;                   /* Keeps the clickable area tight */                 
 }
 
 /* 2. Styles the actual <button> text and removes default browser button box */
@@ -154,7 +157,7 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   }
 
   .endSlideshowControl:active {
-    transform: scale(0.98);
+    translateX(-50%) scale(0.98);
     background-color: transparent;
   }
 
@@ -172,7 +175,7 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   cursor: pointer;
 }
 
-/* Caption text */
+/* Caption text 
 .text {
   color: pink;
   font-size: 18px;
@@ -183,6 +186,7 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   left: 20%;
   text-align: left;
 }
+*/
 
 /* Number text (1/3 etc) */
 .numbertext {
