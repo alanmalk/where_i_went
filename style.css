@@ -54,16 +54,21 @@ body.slideshow-active .triggerWrapper {
   display: block;
 }
 
-.bottom-div {
+.bottom-footer {
   position: fixed;
   bottom: 0;
   left: 0;
   width: 100%;
-  background-color: #333;
-  color: white;
   text-align: center;
-  padding: 15px;
-  z-index: 1000; /* Keeps it above other page content */
+  padding: 10px;
+  background-color: #f8f9fa; /* Prevents page text from bleeding through */
+  font-size: 0.85rem;        /* Replaces the small size of an h5 */
+  color: #555;
+  z-index: 1000;
+}
+
+.bottom-footer p {
+  margin: 0; /* Removes default browser spacing around paragraphs */
 }
 
 .opening-img { /* Beginner warning - start class with a dot for use with 'class' */
