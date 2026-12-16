@@ -4,6 +4,8 @@
 :root { --slideshow-visibility: none; }
 
 body { /* Making adjustments for eventual slide show by shrinking the image later. */
+  display: flex;           /* Added to push footer down */
+  flex-direction: column;  /* Added to stack content and footer vertically */
   margin: 0;
   padding: 20px;
   box-sizing: border-box; /* Includes the 20px padding inside the 100vh limit */
@@ -20,6 +22,10 @@ body { /* Making adjustments for eventual slide show by shrinking the image late
   font-size: 16px;      /* Prevents iOS Safari from auto-zooming and keeps phone text readable */
   line-height: 1.5;     /* Adds comfortable vertical breathing room between lines */
   color: #222222;       /* Softer, less harsh contrast than pure #000000 */
+}
+
+.content {
+  flex: 1;
 }
 
 /* Brighter, metallic silver screen theater look when slideshow is open */
@@ -46,17 +52,24 @@ body.slideshow-active .mySlides img {
 
 body.slideshow-active .page-header,
 body.slideshow-active .triggerWrapper { display: none !important; }
-body.slideshow-active .site-footer { 
-  display: none;
+.site-footer { 
   text-align: center;
   padding: 12px;
   font-size: 0.85rem;
   color: #666;
 }
 
+.content {
+  flex: 1;
+}
+
 .site-footer p {
-  margin: 0; /* Removes default browser paragraph spacing */
-}}
+  margin: 0;
+}
+
+body.slideshow-active .site-footer {
+  display: none;
+}
 
 .page-header,
 .triggerWrapper {
