@@ -46,7 +46,17 @@ body.slideshow-active .mySlides img {
 
 body.slideshow-active .page-header,
 body.slideshow-active .triggerWrapper { display: none !important; }
-body.slideshow-active .site-footer { display: none; }
+body.slideshow-active .site-footer { 
+  display: none;
+  text-align: center;
+  padding: 12px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.site-footer p {
+  margin: 0; /* Removes default browser paragraph spacing */
+}}
 
 .page-header,
 .triggerWrapper {
