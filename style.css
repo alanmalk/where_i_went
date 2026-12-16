@@ -54,6 +54,18 @@ body.slideshow-active .triggerWrapper {
   display: block;
 }
 
+.bottom-div {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  z-index: 1000; /* Keeps it above other page content */
+}
+
 .opening-img { /* Beginner warning - start class with a dot for use with 'class' */
   display: block;
   margin-left: auto;
