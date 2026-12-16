@@ -45,9 +45,8 @@ body.slideshow-active .mySlides img {
 }
 
 body.slideshow-active .page-header,
-body.slideshow-active .triggerWrapper {
-  display: none !important;
-}
+body.slideshow-active .triggerWrapper { display: none !important; }
+body.slideshow-active .site-footer { display: none; }
 
 .page-header,
 .triggerWrapper {
