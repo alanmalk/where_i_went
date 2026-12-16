@@ -59,10 +59,6 @@ body.slideshow-active .triggerWrapper { display: none !important; }
   color: #666;
 }
 
-.content {
-  flex: 1;
-}
-
 .site-footer p {
   margin: 0;
 }
