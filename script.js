@@ -1,10 +1,12 @@
 let activeSlideshow = null;
 
 document.addEventListener("DOMContentLoaded", () => {
-  const placeholderOne = document.getElementById("slideshow_one-placeholder");
-  const placeholderTwo = document.getElementById("slideshow_two-placeholder");
+  const placeholderOne   = document.getElementById("slideshow_one-placeholder");
+  const placeholderTwo   = document.getElementById("slideshow_two-placeholder");
+  const placeholderThree = document.getElementById("slideshow_three-placeholder");
+  const placeholderFour = document.getElementById("slideshow_four-placeholder");
 
-  // Wait for BOTH external slide files to finish loading before initializing
+  // Wait for ALL external slide files to finish loading before initializing
   const loadOne = placeholderOne
     ? fetch("slideshow_one.html")
         .then((res) => res.text())
@@ -21,8 +23,25 @@ document.addEventListener("DOMContentLoaded", () => {
         })
     : Promise.resolve();
 
-  Promise.all([loadOne, loadTwo])
+    const loadThree = placeholderThree
+    ? fetch("slideshow_three.html")
+        .then((res) => res.text())
+        .then((data) => {
+          placeholderThree.outerHTML = data;
+        })
+    : Promise.resolve();
+
+      const loadFour = placeholderFour
+    ? fetch("slideshow_four.html")
+        .then((res) => res.text())
+        .then((data) => {
+          placeholderFour.outerHTML = data;
+        })
+    : Promise.resolve();
+
+  Promise.all([loadOne, loadTwo, loadThree, loadFour])
     .then(() => {
+      console.log("load one, two, three, four:::", loadOne, loadTwo, loadThree, loadFour);
       initSlideshows();
     })
     .catch((err) => console.error("Failed to load slides:", err));
@@ -36,7 +55,7 @@ function initSlideshows() {
     const nextButton = container.querySelector(".next");
     const closeButton = container.querySelector(".close-slideshow");
     const slides = container.getElementsByClassName("mySlides");
-
+    console.log("InitSlideshows(), wrapper is:", wrapper);
     let slideIndex = 1;
 
     // Automatically create and populate "1 / N" counter badges for ALL slides
@@ -51,14 +70,28 @@ function initSlideshows() {
     });
 
     function showSlides(n) {
+      console.log("showSlides N:", n);
       if (slides.length === 0) return;
       if (n > slides.length) slideIndex = 1;
       if (n < 1) slideIndex = slides.length;
 
       for (let i = 0; i < slides.length; i++) {
         slides[i].style.display = "none";
+
+        // Pause and reset any video when hiding its slide
+        const vid = slides[i].querySelector("video");
+        if (vid) {
+          vid.pause();
+          vid.currentTime = 0;
+        }
       }
-      slides[slideIndex - 1].style.display = "block";
+
+      const activeSlide = slides[slideIndex - 1];
+      activeSlide.style.display = "block";
+      const activeVid = activeSlide.querySelector("video");
+      if (activeVid) {
+        activeVid.play().catch(() => {}); // .catch prevents errors if browser blocks unmuted autoplay
+      }
     }
 
     function plusSlides(n) {

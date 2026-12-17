@@ -45,8 +45,9 @@ body.slideshow-active .slideshow-container span {
   text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
 }
 
-/* Subtle silver-screen glow/frame on slideshow photos (excludes control icons) */
-body.slideshow-active .mySlides img {
+/* Subtle silver-screen glow/frame on slideshow photos AND videos */
+body.slideshow-active .mySlides img,
+body.slideshow-active .mySlides video {
   box-shadow: 0 0 40px rgba(220, 230, 240, 0.25), 0 8px 24px rgba(0, 0, 0, 0.85);
 }
 
@@ -96,15 +97,46 @@ body.slideshow-active .site-footer {
   z-index: 999;
 }
 
+.mySlides {
+  display: none;      /* Hide the images by default */
+  text-align: center; /* Centering for inline elements by default*/
+}
+
 /* Shrinks slide photo enough so caption + controls fit cleanly inside the viewport */
-.mySlides img {
-  max-height: calc(100vh - 180px);  /* Fallback */
+.mySlides img, .mySlides video {
+  max-height: calc(100vh - 180px);  /* Fallback for old browsers. */
   max-height: calc(100svh - 180px); /* Prevents jump on mobile scroll */
   max-width: 100%;
   display: block;
-  width: auto;
+  margin: 0 auto; /* Centers all images inside .mySlides horizontally */
   height: auto;
   object-fit: contain;
+}
+
+/* Replace BOTH .mySlides span and .slideshow-container span with this single rule: */
+.slideshow-container span {
+  display: block;               /* Allows the span to accept width and margin properties */
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);  /* Centers the 90dvw box cleanly under the centered photo */
+  width: 90vw;                   /* Fallback for older browsers. Warnings issued by Phoenix - IGNORE */
+  width: 90dvw;                  /* Uses 90% of the browser viewport width */
+  max-width: none;               /* Allows text to expand wider than narrow portrait photos */
+  margin-top: 10px;
+  padding: 8px 12px;
+  color: green;
+  font-size: 24px;
+  text-align: center;
+}
+
+@media not all { /* Disable the next 2 code fragments */
+.mySlides span {
+  display: block; /* Allows the span to accept width and margin properties */
+  width: 90vw;   /* Fallback for older browsers.  Warnings issued by Phoenix - IGNORE*/
+  width: 90dvw;  /* Uses 90% of the browser viewport width */
+  max-width: none; /* Removes the parent container width restriction */
+  margin: 10px 0 0 calc(50% - 45dvw); /* Centers the 90dvw span relative to the full screen */
+  text-align: center;
 }
 
 /* Keeps long captions from stretching the container wider than the photo */
@@ -117,9 +149,7 @@ body.slideshow-active .site-footer {
   padding: 8px 12px;
   text-align: center;
 }
-
-/* Hide the images by default */
-.mySlides { display: none; }
+} /* End of disable 2 code fragments */
 
 /* Trigger image styling */
 .slideshowtrigger {
